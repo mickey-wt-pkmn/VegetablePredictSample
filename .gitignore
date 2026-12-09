@@ -1,0 +1,32 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Env(例は許可)
+.env
+*.env
+*.env.local
+api/.env
+!.env.example
+!api/.env.example
+
+# Python(FastAPI / api)
+**/__pycache__/
+api/**/*.py[cod]
+api/.pytest_cache/
+api/.mypy_cache/
+api/.ruff_cache/
+api/.coverage
+api/.venv/
+api/venv/
+api/htmlcov/
+api/.ipynb_checkpoints
+api/*.egg-info/
+api/build/
+api/dist/
+
+# Model artifacts
+ml_volume/model/*.joblib

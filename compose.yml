@@ -1,0 +1,11 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: predict-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./api:/app
+      - ./ml_volume:/opt/ml
